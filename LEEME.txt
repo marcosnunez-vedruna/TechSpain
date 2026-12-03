@@ -1,0 +1,22 @@
+TECHSPAIN - PROYECTO DE INGLÉS · 2.º DAW
+======================================
+
+1. Descomprime el ZIP completo en una carpeta.
+2. Abre index.html en Chrome, Edge o Firefox.
+3. Navega por Home, Shop, IT Services, About Us, Our Team y Contact.
+
+La web no necesita internet ni dependencias. Todos los recursos están en assets/.
+Para garantizar que el carrito se mantiene al cambiar de página, se recomienda
+abrir la carpeta en VS Code con Live Server o ejecutar desde esta carpeta:
+    python -m http.server 8000
+Luego abre http://localhost:8000 en el navegador.
+El carrito usa localStorage; al abrir archivos directamente (file://), cada
+navegador puede tratar el almacenamiento de forma distinta.
+
+La tienda y el formulario son simulaciones: no se realizan compras, cobros
+ni envíos de correos. La dirección, mapa, teléfono, productos e historia son
+ficticios. Los retratos de empleados son generados y la foto del CEO es la
+que proporcionó el estudiante. Los productos y servicios tienen imágenes SVG
+originales, no fotografías comerciales.
+
+Durante la exposición, recomendamos seguir el orden del guion adjunto.

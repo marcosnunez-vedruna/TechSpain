@@ -1,0 +1,37 @@
+TECHSPAIN - ORAL PRESENTATION (B1)
+
+01 Home | 0:00–0:40
+[Enseña la portada, el eslogan y el logo.]
+Good morning, everyone. Today I am going to present my IT company, TechSpain. My name is Marcos Núñez Curiel, and in this project I am the founder and CEO of the company. Our slogan is “All your IT needs in one place.” We sell technology and offer professional IT services. Our main objective is to make technology easier for everyone. This is our homepage. From here, customers can visit the shop, explore our services, meet our team or contact us.
+
+02 About Us | 0:40–1:25
+[Abre About Us y señala tu foto y las fechas.]
+TechSpain is a fictional startup based in Seville, Spain. I founded the company in 2020 as a small repair workshop. In 2023, we opened our online shop and introduced more digital services. Today, we sell IT equipment and repair computers and smartphones. We also help small businesses with their networks and websites. At the moment, we are expanding our catalogue and developing an online appointment system. As CEO, I manage the company, organise the departments and make business decisions.
+
+03 Shop | 1:25–2:40
+[Enseña las categorías. Filtra Smartphones, añade Nova X5 al carrito y muestra el total.]
+Now let me show you our online shop. We have twenty-four products in six categories: computers, PC components, peripherals, smartphones, mobile accessories and networking. For example, we sell laptops, processors, motherboards, RAM chips, keyboards and monitors. We also sell routers and Ethernet cables.
+
+This is the Nova X5. It is a slimline smartphone with a high-quality camera and long battery life. It costs two hundred and ninety-nine euros. We also offer a budget model and a top-of-the-range model. Customers can search for products, filter them by category or price, and sort them by price. I am adding this smartphone to the shopping cart now. The cart shows the total price, and customers can change the quantity. We sell a lot of hardware, but we also install software.
+
+04 IT Services | 2:40–3:50
+[Abre IT Services y recorre las ocho tarjetas sin leerlas literalmente.]
+Our company offers eight professional IT services. First, we repair smartphones and replace damaged screens and batteries. We install and reinstall software and apps. We also offer remote and on-site troubleshooting. For example, if a computer freezes, we can diagnose the problem, check for loose connections or restart the computer.
+
+We repair PCs and replace damaged hardware. We maintain websites and fix bugs. We improve computer performance by upgrading RAM or storage. We set up networks, install routers and reconnect cables when necessary. Finally, we recover lost data and back up important files. Customers can request a service using the contact form.
+
+05 Our Team | 3:50–5:05
+[Muestra los retratos y después baja al organigrama.]
+Our team is international. We have seven specialist employees in three departments: Administration, Technical Support and Development.
+
+In Administration, Lucía Martín is our data entry operator. She enters customer information and updates product records. In Technical Support, Daniel Brooks is our support technician. He repairs computers and solves technical problems. Amir Haddad is our network administrator. He configures networks and maintains servers. Camila Torres is our help desk technician. She assists customers over the phone.
+
+In Development, Sophie Laurent is our programmer. She writes code and develops applications. Lukas Weber is our software tester. He tests software and identifies bugs. Matteo Rossi is our web designer. He designs user-friendly websites. Right now, Sophie is developing our appointment system and Lukas is testing new features. All three departments work together.
+
+06 Contact + conclusion | 5:05–6:10
+[Enseña formulario, teléfono, correo y mapa. Señala la ruta azul.]
+Finally, this is our contact page. Customers can fill in the contact form, contact us by phone or send us an email. Our fictional shop is in the Nervión area of Seville. You can get there by metro, bus or car.
+
+To explain the route, look at this example map. From the metro exit, go straight ahead along Main Street. Go past the supermarket. Turn left at the traffic lights and walk along Tech Plaza. Our shop is on your right, at the corner. There is also a car park near our shop.
+
+To sum up, TechSpain is a growing IT company that offers hardware, software and technical support in one place. Thank you for listening. Do you have any questions?
